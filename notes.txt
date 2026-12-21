@@ -1,0 +1,92 @@
+Language            library                     framework 
+----------          ------------                ---------------
+JavaScript          react, lodash               Angular, VueJs, NextJS 
+                    axios, d3.js, zod 
+                    .... 
+                    playwright                  playwright test 
+
+- programming       a collection               - predefined structure for building applications or tests 
+capablities         of reusable code 
+
+
+Javascript Tools 
+-----------------------
+     - package managers 
+            - npm, yarn, etc.   
+            - install and manage the dependencies 
+     - package executors 
+            - npx, npm exec 
+     - compilers / transpilers 
+            - tsc, babel, swc etc. 
+     - module bundlers 
+            - webpack, vite, esbuild, rollup, etc. 
+     - build tools 
+            - vite, parcel etc. 
+     - linters  
+        - eslint, etc. 
+     - 
+
+
+
+
+
+Web developement        - Angular / React / vuejs 
+
+fullstack developement  - nextjs, Nuxt
+
+backend applications    - REST APIs, microservicess, server side applicaitons 
+
+Mobile Application      - react native 
+
+Desktop applications    - 
+
+API Testing             - playwright
+
+Performance Testing     - load testing, stress testing etc. 
+
+AI & Machine learning   - langchain.js, tesorflow.js 
+
+serverless funcitons       - AWS Lambda, Google Functions, Azure Functions 
+
+
+1995        - introduced 
+
+1997    - submitted to ECMA for standardization
+        - since then ECMA keeps publishing "specifications" / "Standards", which every browser would implement 
+
+
+1997    - ES1 
+1998    - ES2
+1999    - ES3
+2009    - ES5
+2015    - ES6   (introduced several modern feature in js )
+            - module system 
+            - let, const keyword 
+            - arrow functions 
+            - object destructuring 
+            - spread, rest operators 
+            - promises 
+            - async, await 
+            - classes and objects 
+
+2016    - ES7 
+
+2021
+2022
+2025
+
+
+Inside the browsers 
+    - javascript engine, which is responsible to execute the js code 
+
+    - chrome        - v8
+    - mozilla       - spider monkey 
+    - IE            - chakra
+    - opera 
+    - 
+
+2008 - NodeJS 
+    - run time environement for javascript 
+    - v8
+
+

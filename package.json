@@ -1,0 +1,18 @@
+{
+  "name": "javascript-for-playwright",
+  "version": "1.0.0",
+  "description": "Step-by-step JavaScript study notes for a Playwright test automation cohort",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/run-all.js",
+    "phase1": "node scripts/run-all.js phase-1",
+    "phase2": "node scripts/run-all.js phase-2",
+    "phase3": "node scripts/run-all.js phase-3",
+    "phase4": "node scripts/run-all.js phase-4",
+    "phase5": "node scripts/run-all.js phase-5",
+    "phase6": "node scripts/run-all.js phase-6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
