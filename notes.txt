@@ -24,10 +24,6 @@ Javascript Tools
             - vite, parcel etc. 
      - linters  
         - eslint, etc. 
-     - 
-
-
-
 
 
 Web developement        - Angular / React / vuejs 
@@ -90,3 +86,47 @@ Inside the browsers
     - v8
 
 
+In JavaScript functions are first class objects 
+--------------------
+       - function can be assigned to a variable 
+              
+              const sayHello = function(){
+                     console.log('saying Hello')
+              }
+
+              const sayHello = () => console.log('saying Hello')
+
+
+       - a function can be passed as argument to another function (commonly - callback)
+
+                     function greet(fn){
+
+                            fn();         //invoke the fn()
+                     }
+
+                     greet(sayHello)
+
+       - a function can be returned from another function 
+
+                     function multiplier(factor){
+                            return (number) => number * factor 
+                     }
+
+                    const double =  multiplier(2)
+
+       - functions can be stored inside arrays, lists, or as properties of objects 
+
+
+       const config = {
+              setPath: function(){
+
+              }
+       }
+
+
+Scopes
+------------  
+       - global scope 
+       - function scope 
+       - block scope 
+       - module scope 

@@ -22,6 +22,16 @@ order you'll need it. Every topic has:
 | 5 | [phase-5-oop](phase-5-oop/) | 49–56 | Page Object Model (POM) is built with classes |
 | 6 | [phase-6-bridge-to-playwright](phase-6-bridge-to-playwright/) | 57–62 | Modules, npm, env variables, and a **mini Playwright you build yourself** |
 
+## 🌟 Must-Run Demos
+
+| Demo | Command | Shows |
+|------|---------|-------|
+| Mini test runner from callbacks | `node phase-2-functions/17-callbacks.js` | How `test('name', () => {})` works inside |
+| How `{ page }` is passed | `node phase-3-objects-and-data/27-destructuring.js` | Fixtures = parameter destructuring |
+| **Removing `await`** ⭐ | `node phase-4-async/missing-await-demo.js` | Out-of-order steps, closed pages, false PASSes |
+| Page Object Model | `node phase-5-oop/pom-example/login.test.js` | Classes, inheritance, composition, data-driven tests |
+| Mini Playwright | `node phase-6-bridge-to-playwright/61-reading-playwright-code.js` | `test`, `describe`, `beforeEach`, `await expect` |
+
 ## 📅 Suggested 5-Day Schedule (Week 1)
 
 | Day | Morning | Afternoon |

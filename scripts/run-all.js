@@ -20,7 +20,9 @@ function collect(dir) {
 const files = readdirSync(root)
   .filter((d) => d.startsWith(filter) && statSync(join(root, d)).isDirectory())
   .flatMap((d) => collect(join(root, d)))
-  .filter((f) => !f.endsWith('exercises.js')) // exercise starters contain TODOs
+  .filter((f) => !f.endsWith('exercises.js'))   // exercise starters contain TODOs
+  .filter((f) => !f.includes('playwright-preview')) // needs @playwright/test (Week 2)
+  .filter((f) => !f.includes('final-project/starter')) // learner starter code
   .sort();
 
 let failed = 0;

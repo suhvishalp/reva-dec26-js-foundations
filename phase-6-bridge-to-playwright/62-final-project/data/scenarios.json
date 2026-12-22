@@ -1,0 +1,33 @@
+{
+  "environments": {
+    "qa": { "name": "QA", "slowMs": 400 },
+    "prod": { "name": "Production", "slowMs": 250 }
+  },
+  "scenarios": [
+    {
+      "name": "standard user buys two items",
+      "user": { "username": "standard_user", "password": "secret_sauce" },
+      "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+      "expectedCartCount": 2
+    },
+    {
+      "name": "standard user buys one item",
+      "user": { "username": "standard_user", "password": "secret_sauce" },
+      "products": ["Sauce Labs Fleece Jacket"],
+      "expectedCartCount": 1
+    },
+    {
+      "name": "locked out user is blocked",
+      "user": { "username": "locked_out_user", "password": "secret_sauce" },
+      "products": [],
+      "expectLoginError": "locked out"
+    },
+    {
+      "name": "wrong expected count (demo failure)",
+      "user": { "username": "standard_user", "password": "secret_sauce" },
+      "products": ["Sauce Labs Onesie", "Sauce Labs Backpack"],
+      "expectedCartCount": 3
+    }
+  ],
+  "smokeChecks": ["login page loads", "inventory shows 4 products", "cart is reachable without login"]
+}
