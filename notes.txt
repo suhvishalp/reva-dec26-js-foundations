@@ -130,3 +130,48 @@ Scopes
        - function scope 
        - block scope 
        - module scope 
+
+
+
+Regex flags
+---------------------
+
+i                    ignore case 
+g                    Global 
+m                    Multiline 
+s                    DotAll 
+
+regex classes 
+----------------
+\d                   any degit 
+\D                   any non-digit 
+\w                   any word character, any letter, any digit and underscore 
+\W                   non-word characters 
+\s                   space character, i.e. space, tab, newline
+\S                   non-whitespace characters 
+.                    any single character
+
+character ranges
+--------------------
+[PSFH]
+[a-z]
+[A-Z]
+[A-Za-z]
+[0-9]
+[^0-3]
+
+Quantifiers
+------------------------
+*                    zero or more
+
++                    one or more
+
+?                    zero or one
+
+{n}                  exactly n times 
+
+{n,}                 at least n times
+
+{n, m}               between n and m times 
+
+/^[a-zA-Z0-9]{6, 12}$/gi
